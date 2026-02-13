@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1120</width>
+    <height>495</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ================= MAIN WINDOW ================= */
+
+QMainWindow {
+    background-color: #1e1f22;
+}
+
+/* ================= MENU BAR ================= */
+
+QMenuBar {
+    background-color: #2a2b2f;
+    color: #e6e6e6;
+    padding: 4px;
+}
+
+QMenuBar::item:selected {
+    background-color: #3a3b40;
+}
+
+QMenu {
+    background-color: #2a2b2f;
+    color: #e6e6e6;
+    border: 1px solid #3a3b40;
+}
+
+QMenu::item:selected {
+    background-color: #4da3ff;
+    color: #ffffff;
+}
+
+/* ================= LABELS ================= */
+
+QLabel {
+    color: #dcdcdc;
+    font-size: 13px;
+}
+
+/* Song title */
+#Song_label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Artist */
+#Artist_label {
+    font-size: 12px;
+    color: #a0a0a0;
+}
+
+/* Time labels */
+#Start_label,
+#End_label {
+    font-size: 11px;
+    color: #9a9a9a;
+}
+
+/* ================= ALBUM IMAGE ================= */
+
+#Image_label {
+    background-color: #2f3136;
+    border-radius: 10px;
+}
+
+/* ================= BUTTONS ================= */
+
+QPushButton {
+    background-color: #4da3ff;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #6bb2ff;
+}
+
+QPushButton:pressed {
+    background-color: #2f7bdc;
+}
+
+/* ================= SLIDERS ================= */
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #3a3b40;
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #4da3ff;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    width: 14px;
+    height: 14px;
+    margin: -4px 0;
+    background: #ffffff;
+    border: 2px solid #4da3ff;
+    border-radius: 7px;
+}
+
+/* ================= VOLUME LABEL ================= */
+
+#lblVolume {
+    font-size: 12px;
+    color: #e0e0e0;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_2">
+    <item>
+     <layout class="QFormLayout" name="formLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="Image_label">
+        <property name="text">
+         <string>Image</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+         <widget class="QLabel" name="Song_label">
+          <property name="text">
+           <string>Song</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="Artist_label">
+          <property name="text">
+           <string>Artist</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout"/>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_4">
+      <item>
+       <widget class="QLabel" name="Start_label">
+        <property name="text">
+         <string>Start</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QSlider" name="Status">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="End_label">
+        <property name="text">
+         <string>End</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_3">
+      <item>
+       <widget class="QPushButton" name="Play">
+        <property name="text">
+         <string>Play</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Repeat">
+        <property name="text">
+         <string>Repeat</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Previous">
+        <property name="text">
+         <string>Prev</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Next">
+        <property name="text">
+         <string>Next</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <item>
+       <widget class="QLabel" name="lblVolume">
+        <property name="text">
+         <string>Volume Up</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QSlider" name="VolumeSlider">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="Volume_label">
+        <property name="text">
+         <string>Volume</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1120</width>
+     <height>34</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu">
+    <property name="title">
+     <string>File</string>
+    </property>
+    <addaction name="actionOpen_File"/>
+    <addaction name="actionPlayOnline"/>
+   </widget>
+   <addaction name="menuMenu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionOpen_File">
+   <property name="text">
+    <string>Open File</string>
+   </property>
+  </action>
+  <action name="actionPlayOnline">
+   <property name="text">
+    <string>Play Online</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
